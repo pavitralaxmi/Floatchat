@@ -1,0 +1,56 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --indigo: #1E3A8A;
+  --deepblue: #0F5F73;
+  --teal: #2EC4B6;
+  --aqua: #3EDBF0;
+  --softgrey: #E5E5E5;
+  --coral: #FF5A5F;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background: linear-gradient(to right, var(--indigo), var(--deepblue), var(--teal));
+  color: white;
+  min-height: 100vh;
+}
+
+.gradient-bg {
+  background: linear-gradient(to right, var(--indigo), var(--deepblue), var(--teal));
+}
+
+.card {
+  background-color: white;
+  border-radius: 0.5rem;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 15px rgba(0, 0, 0, 0.1);
+}
+
+.btn-primary {
+  background-color: var(--coral);
+  color: white;
+  transition: background-color 0.2s;
+}
+
+.btn-primary:hover {
+  background-color: #e64a4f;
+}
+
+.btn-secondary {
+  background-color: var(--aqua);
+  color: white;
+  transition: background-color 0.2s;
+}
+
+.btn-secondary:hover {
+  background-color: #35c4d8;
+}
+

@@ -1,0 +1,11 @@
+question,answer
+"Hello","Hello! How can I help you today?"
+"Hi","Hi there! How can I assist you with FloatChat?"
+"How are you?","I'm doing well, thank you for asking! How can I help you today?"
+"What is FloatChat?","FloatChat is a modern communication platform with AI-powered chatbot, visualization tools, and profile management features."
+"Who made FloatChat?","FloatChat was developed as a full-stack project using Flask and React with a focus on clean, professional design."
+"What can you do?","I can answer questions, help you navigate the platform, provide information about ocean technology, and assist with your tasks."
+"Tell me about ocean technology","Ocean technology encompasses various tools and methods for exploring, monitoring, and utilizing marine environments sustainably. This includes underwater vehicles, sensors, renewable energy systems, and data visualization tools."
+"What are the features of FloatChat?","FloatChat features include user authentication, an AI chatbot, data visualization tools, comic collections, and profile management with a professional UI inspired by ocean themes."
+"How do I use the chatbot?","Simply type your message in the input field at the bottom of the chatbot page and press send. I'll respond to your questions as helpfully as possible!"
+"What is the ocean-tech palette?","The Ocean-Tech Palette used in FloatChat includes gradient backgrounds from Indigo to Deep Blue to Teal, Bright Aqua for buttons and highlights, Soft Grey for neutral backgrounds, and Coral Red for important calls to action."
