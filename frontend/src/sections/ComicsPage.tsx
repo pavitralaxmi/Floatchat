@@ -6,31 +6,31 @@ const comicData = [
   {
     id: 1,
     title: "Ocean Explorer",
-    image: "https://via.placeholder.com/800x400?text=Ocean+Explorer+Comic",
+    image: "https://cdn.pixabay.com/photo/2017/08/30/01/05/milky-way-2695569_1280.jpg",
     description: "Follow the adventures of Argo robots exploring the deep ocean."
   },
   {
     id: 2,
     title: "Data Dive",
-    image: "https://via.placeholder.com/800x400?text=Data+Dive+Comic",
+    image: "https://cdn.pixabay.com/photo/2016/11/29/05/45/astronomy-1867616_1280.jpg",
     description: "Visualizing ocean data has never been this exciting!"
   },
   {
     id: 3,
     title: "Climate Chronicles",
-    image: "https://via.placeholder.com/800x400?text=Climate+Chronicles",
+    image: "https://cdn.pixabay.com/photo/2016/10/20/18/35/earth-1756274_1280.jpg",
     description: "How Argo floats help us understand climate change."
   },
   {
     id: 4,
     title: "Marine Mysteries",
-    image: "https://via.placeholder.com/800x400?text=Marine+Mysteries",
+    image: "https://cdn.pixabay.com/photo/2017/03/23/09/34/whale-2167930_1280.jpg",
     description: "Uncovering the secrets of the deep blue sea."
   },
   {
     id: 5,
     title: "Tech Tides",
-    image: "https://via.placeholder.com/800x400?text=Tech+Tides",
+    image: "https://cdn.pixabay.com/photo/2017/02/10/16/31/water-2055780_1280.jpg",
     description: "The cutting-edge technology behind ocean monitoring."
   }
 ];
@@ -57,6 +57,19 @@ const ComicsPage = () => {
   return (
     <div className="max-w-6xl mx-auto">
       <h1 className="text-3xl font-bold mb-8 text-indigo dark:text-aqua">Ocean Comics</h1>
+      
+      {/* Featured Video */}
+      <div className="mb-8 bg-white dark:bg-gray-800 rounded-lg shadow-lg overflow-hidden">
+        <h2 className="text-2xl font-bold p-4 text-indigo dark:text-aqua">Featured Comic Video</h2>
+        <video 
+          controls 
+          className="w-full h-auto"
+          poster="/assets/argo-map.jpg"
+        >
+          <source src="/assets/comic.mp4" type="video/mp4" />
+          Your browser does not support the video tag.
+        </video>
+      </div>
       
       <div className="relative bg-white dark:bg-gray-800 rounded-lg shadow-lg overflow-hidden">
         {/* Carousel */}
