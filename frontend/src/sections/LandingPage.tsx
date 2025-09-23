@@ -10,7 +10,7 @@ const LandingPage = () => {
   };
 
   return (
-    <div className="min-h-screen">
+    <div className="min-h-screen bg-black">
       {/* Header */}
       <header className="flex justify-between items-center p-6">
         <div className="flex items-center">
@@ -48,13 +48,13 @@ const LandingPage = () => {
         <div className="w-full md:w-1/2 flex justify-center">
           <div className="w-full max-w-md bg-white/10 backdrop-blur-sm rounded-xl p-6 shadow-2xl">
             <div className="h-64 bg-gradient-to-br from-aqua/30 to-teal/30 rounded-lg flex items-center justify-center">
-              <span className="text-4xl">🌊</span>
+              <img src="/assets/ocean.jpg" alt="Ocean Wave" className="w-full h-full object-contain" />
             </div>
-            <div className="mt-4 space-y-2">
+            {/* <div className="mt-4 space-y-2">
               <div className="h-4 bg-white/20 rounded-full w-3/4"></div>
               <div className="h-4 bg-white/20 rounded-full w-1/2"></div>
               <div className="h-4 bg-white/20 rounded-full w-5/6"></div>
-            </div>
+            </div> */}
           </div>
         </div>
       </section>

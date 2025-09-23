@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="100%" height="100%">
+  <defs>
+    <linearGradient id="oceanGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0077be" />
+      <stop offset="50%" stop-color="#00a9e0" />
+      <stop offset="100%" stop-color="#00ccff" />
+    </linearGradient>
+  </defs>
+  <g>
+    <path d="M0,352 C64,288 96,288 128,320 C160,352 192,352 224,320 C256,288 288,288 320,320 C352,352 384,352 416,320 C448,288 480,288 512,320 L512,512 L0,512 Z" fill="url(#oceanGradient)" />
+    <path d="M0,384 C32,352 64,352 96,384 C128,416 160,416 192,384 C224,352 256,352 288,384 C320,416 352,416 384,384 C416,352 448,352 480,384 L480,512 L0,512 Z" fill="#0077be" opacity="0.7" />
+    <path d="M32,416 C64,384 96,384 128,416 C160,448 192,448 224,416 C256,384 288,384 320,416 C352,448 384,448 416,416 L416,512 L32,512 Z" fill="#00a9e0" opacity="0.5" />
+    <circle cx="400" cy="300" r="8" fill="white" opacity="0.6" />
+    <circle cx="350" cy="320" r="6" fill="white" opacity="0.6" />
+    <circle cx="300" cy="310" r="4" fill="white" opacity="0.6" />
+    <circle cx="250" cy="330" r="5" fill="white" opacity="0.6" />
+    <circle cx="150" cy="320" r="7" fill="white" opacity="0.6" />
+    <circle cx="100" cy="310" r="5" fill="white" opacity="0.6" />
+  </g>
+</svg>
